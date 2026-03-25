@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Conda
+.conda/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Data files
+data/uploads/*
+!data/uploads/.gitkeep
+outputs/exports/*
+!outputs/exports/.gitkeep
+
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Model files (if downloading locally)
+models/
+*.bin
+*.onnx
+*.ckpt
+
+
+# CI/CD artifacts
+coverage.xml
+.coverage
+htmlcov/
+*.sarif
+changelog.md
+
+# Test artifacts
+.pytest_cache/

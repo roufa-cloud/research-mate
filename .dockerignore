@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Logs
+logs/
+*.log
+
+# Data volumes
+data/uploads/*
+data/vector_db/*
+outputs/exports/*
+demo_images/*
+
+# Keep .gitkeep files
+!**/.gitkeep
+
+# Tests
+tests/sample_papers/*.pdf
+test_*.py
+
+# Documentation
+*.md
+!README.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose.yml
